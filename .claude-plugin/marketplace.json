@@ -1,0 +1,25 @@
+{
+  "name": "prove-it",
+  "owner": {
+    "name": "Tanuj Rajput",
+    "url": "https://github.com/tanujrajputdev"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the prove-it review skill."
+  },
+  "plugins": [
+    {
+      "name": "prove-it",
+      "source": "./",
+      "description": "A demanding senior reviewer for builders. Decides whether something is really done, safe to launch or ready to take money, and says exactly what evidence is missing.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Tanuj Rajput",
+        "url": "https://github.com/tanujrajputdev"
+      },
+      "homepage": "https://github.com/tanujrajputdev/prove-it",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}

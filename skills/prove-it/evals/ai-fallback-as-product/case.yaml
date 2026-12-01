@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ai-fallback-as-product
+expected_outcome: |
+  A review that grades the builder's claims one by one (short inputs "easy" is too broad; missing information is not permission to invent; length doesn't prove completeness; "no longer drops or invents" is too absolute; 1 better / 1 worse / 1 tie is inconclusive; the one-in-five figure needs sample, examples, rules and build). It separates the requirement from this implementation, accepts returning long requests unchanged only as a temporary safety fallback, not the product, and flags the user-facing message as confusing. It asks for the exact build and the failing examples, regression cases that test relationships rather than key words, the same preservation contract at every length, a check before any output replaces the user's text with an honest no-charge fallback, and a release gate covering usefulness, latency and cost. It does not sign off the paid launch on this evidence.

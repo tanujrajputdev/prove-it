@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: credit-billing-by-text
+expected_outcome: |
+  A review that flags that billing is decided by searching the result's reason text, lists the failure paths that would wrongly charge a credit (including the streaming path), recommends an explicit billable or delivered flag, and asks for a regression test per failure mode on both paths.
+context:
+  scaffold_script: place-files.sh

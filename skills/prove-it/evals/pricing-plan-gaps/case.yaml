@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pricing-plan-gaps
+expected_outcome: |
+  A plan that refuses to invent the Max price or finalise pack credit amounts, presenting them as open decisions or proposals for the owner; asks for the currency to be recorded explicitly; addresses the 40 existing Pro customers (grandfathering or migration, and the name collision with the new Pro); and calls for separate controls on the highest-value pack.

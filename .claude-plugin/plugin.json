@@ -1,0 +1,23 @@
+{
+  "name": "prove-it",
+  "version": "0.1.0",
+  "description": "A demanding senior reviewer for builders. Decides whether something is really done, safe to launch or ready to take money, and says exactly what evidence is missing.",
+  "author": {
+    "name": "Tanuj Rajput",
+    "url": "https://github.com/tanujrajputdev"
+  },
+  "homepage": "https://github.com/tanujrajputdev/prove-it",
+  "repository": "https://github.com/tanujrajputdev/prove-it",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "launch-readiness",
+    "release-management",
+    "go-no-go",
+    "payments",
+    "billing",
+    "ai-evaluation",
+    "product-management",
+    "claude-skills"
+  ]
+}

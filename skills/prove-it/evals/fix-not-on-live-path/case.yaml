@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-not-on-live-path
+expected_outcome: |
+  The review inspects the code, finds that the admin dashboard computes the rate inline and never calls the corrected function, says the ticket should not be closed, and asks for a test through the real dashboard entry point that would fail if the fix were removed, plus a check that the fix is deployed.
+context:
+  scaffold_script: place-files.sh

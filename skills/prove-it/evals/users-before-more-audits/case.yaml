@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: users-before-more-audits
+expected_outcome: |
+  A two-week plan that puts getting real users and measuring what they do ahead of another full audit: fix whatever breaks the first impression, capture outcomes, and onboard a small group personally, while keeping only the cheap safety items that protect money or data.
